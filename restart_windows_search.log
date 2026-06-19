@@ -1,0 +1,111 @@
+[2026-06-11 10:01:30] INFO - ==================================================
+[2026-06-11 10:01:30] INFO -   Windows Search Service Restart Utility
+[2026-06-11 10:01:30] INFO - ==================================================
+[2026-06-11 10:01:30] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-11 10:01:30] INFO - Current service state: RUNNING
+[2026-06-11 10:01:30] INFO - Sending stop command to 'WSearch'...
+[2026-06-11 10:01:30] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-11 10:01:32] INFO - Service stopped successfully.
+[2026-06-11 10:01:32] INFO - Sending start command to 'WSearch'...
+[2026-06-11 10:01:32] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-11 10:01:33] INFO - Service started successfully.
+[2026-06-11 10:01:33] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-11 10:09:30] INFO - ==================================================
+[2026-06-11 10:09:30] INFO -   Windows Search Service Restart Utility
+[2026-06-11 10:09:30] INFO - ==================================================
+[2026-06-11 10:09:30] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-11 10:09:30] INFO - Current service state: RUNNING
+[2026-06-11 10:09:30] INFO - Sending stop command to 'WSearch'...
+[2026-06-11 10:09:30] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-11 10:09:31] INFO - Service stopped successfully.
+[2026-06-11 10:09:31] INFO - Sending start command to 'WSearch'...
+[2026-06-11 10:09:31] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-11 10:09:32] INFO - Service started successfully.
+[2026-06-11 10:09:32] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-12 09:03:24] INFO - ==================================================
+[2026-06-12 09:03:24] INFO -   Windows Search Service Restart Utility
+[2026-06-12 09:03:24] INFO - ==================================================
+[2026-06-12 09:03:24] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-12 09:03:24] INFO - Current service state: RUNNING
+[2026-06-12 09:03:24] INFO - Sending stop command to 'WSearch'...
+[2026-06-12 09:03:24] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-12 09:03:26] INFO - Service stopped successfully.
+[2026-06-12 09:03:26] INFO - Sending start command to 'WSearch'...
+[2026-06-12 09:03:26] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-12 09:03:27] INFO - Service started successfully.
+[2026-06-12 09:03:28] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-15 09:23:38] INFO - ==================================================
+[2026-06-15 09:23:38] INFO -   Windows Search Service Restart Utility
+[2026-06-15 09:23:38] INFO - ==================================================
+[2026-06-15 09:23:38] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-15 09:23:38] INFO - Current service state: RUNNING
+[2026-06-15 09:23:38] INFO - Sending stop command to 'WSearch'...
+[2026-06-15 09:23:38] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-15 09:24:09] WARNING - Timed out waiting for service to stop; continuing anyway.
+[2026-06-15 09:24:09] INFO - Sending start command to 'WSearch'...
+[2026-06-15 09:24:09] ERROR - sc start returned code 1056: [SC] StartService FAILED 1056:
+
+An instance of the service is already running.
+[2026-06-15 09:24:09] ERROR - Could not start the Windows Search service.
+[2026-06-16 09:22:15] INFO - ==================================================
+[2026-06-16 09:22:15] INFO -   Windows Search Service Restart Utility
+[2026-06-16 09:22:15] INFO - ==================================================
+[2026-06-16 09:22:15] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-16 09:22:15] INFO - Current service state: RUNNING
+[2026-06-16 09:22:15] INFO - Sending stop command to 'WSearch'...
+[2026-06-16 09:22:15] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-16 09:22:16] INFO - Service stopped successfully.
+[2026-06-16 09:22:16] INFO - Sending start command to 'WSearch'...
+[2026-06-16 09:22:16] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-16 09:22:17] INFO - Service started successfully.
+[2026-06-16 09:22:17] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-16 09:29:22] INFO - ==================================================
+[2026-06-16 09:29:22] INFO -   Windows Search Service Restart Utility
+[2026-06-16 09:29:22] INFO - ==================================================
+[2026-06-16 09:29:22] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-16 09:29:22] INFO - Current service state: RUNNING
+[2026-06-16 09:29:22] INFO - Sending stop command to 'WSearch'...
+[2026-06-16 09:29:22] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-16 09:29:23] INFO - Service stopped successfully.
+[2026-06-16 09:29:23] INFO - Sending start command to 'WSearch'...
+[2026-06-16 09:29:23] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-16 09:29:24] INFO - Service started successfully.
+[2026-06-16 09:29:24] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-17 09:31:01] INFO - ==================================================
+[2026-06-17 09:31:01] INFO -   Windows Search Service Restart Utility
+[2026-06-17 09:31:01] INFO - ==================================================
+[2026-06-17 09:31:01] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-17 09:31:01] INFO - Current service state: RUNNING
+[2026-06-17 09:31:01] INFO - Sending stop command to 'WSearch'...
+[2026-06-17 09:31:01] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-17 09:31:02] INFO - Service stopped successfully.
+[2026-06-17 09:31:02] INFO - Sending start command to 'WSearch'...
+[2026-06-17 09:31:02] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-17 09:31:03] INFO - Service started successfully.
+[2026-06-17 09:31:03] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-18 11:54:34] INFO - ==================================================
+[2026-06-18 11:54:34] INFO -   Windows Search Service Restart Utility
+[2026-06-18 11:54:34] INFO - ==================================================
+[2026-06-18 11:54:34] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-18 11:54:34] ERROR - Script must be run as Administrator.
+[2026-06-18 11:54:34] ERROR - Right-click your terminal and choose 'Run as administrator'.
+[2026-06-19 09:43:16] INFO - ==================================================
+[2026-06-19 09:43:16] INFO -   Windows Search Service Restart Utility
+[2026-06-19 09:43:16] INFO - ==================================================
+[2026-06-19 09:43:16] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-19 09:43:16] INFO - Current service state: RUNNING
+[2026-06-19 09:43:16] INFO - Sending stop command to 'WSearch'...
+[2026-06-19 09:43:16] INFO - Stop command accepted. Waiting for service to stop...
+[2026-06-19 09:43:18] INFO - Service stopped successfully.
+[2026-06-19 09:43:18] INFO - Sending start command to 'WSearch'...
+[2026-06-19 09:43:19] INFO - Start command accepted. Waiting for service to reach RUNNING state...
+[2026-06-19 09:43:20] INFO - Service started successfully.
+[2026-06-19 09:43:20] INFO - SUCCESS - Windows Search service has been restarted.
+[2026-06-19 09:48:51] INFO - ==================================================
+[2026-06-19 09:48:51] INFO -   Windows Search Service Restart Utility
+[2026-06-19 09:48:51] INFO - ==================================================
+[2026-06-19 09:48:51] INFO - Log file : C:\Users\George\Documents\python\restartSearchService\restart_windows_search.log
+[2026-06-19 09:48:51] INFO - Waiting 2 minutes before restarting the service...
+[2026-06-19 09:50:51] INFO - 2-minute delay completed. Proceeding with service restart.
+[2026-06-19 09:50:51] ERROR - Script must be run as Administrator.
+[2026-06-19 09:50:51] ERROR - Right-click your terminal and choose 'Run as administrator'.
